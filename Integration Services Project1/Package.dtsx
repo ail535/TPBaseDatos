@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/14/2025 9:15:48 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="AIMAJUNA"
+  DTS:CreatorName="AIMAJUNA\aimaj"
+  DTS:DTSID="{1B7DDA1C-F79B-4A82-B824-5F69B86B830E}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1008.3"
+  DTS:LocaleID="11274"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionGUID="{DA992298-2D51-4ED3-8471-CB7E0F7E9C04}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:Variables />
+  <DTS:Executables />
+</DTS:Executable>
